@@ -43,6 +43,13 @@ export default function Home() {
           "https://x.com/agentninepro",
           "https://www.instagram.com/agentnine.pro",
         ],
+        subOrganization: {
+          "@type": "Organization",
+          "@id": "https://agentninestudio.com/#organization",
+          name: "AgentNine Studio",
+          url: "https://agentninestudio.com/",
+          description: "Web, app, AI automation and digital marketing agency.",
+        },
       },
     ],
   };

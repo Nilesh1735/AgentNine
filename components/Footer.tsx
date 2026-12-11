@@ -41,6 +41,7 @@ export function Footer() {
             <Link href="/methodology">Trust and methodology</Link>
             <Link href="/join">Join us</Link>
             <Link href="/contact">Contact</Link>
+            <a href="https://agentninestudio.com/" target="_blank" rel="noopener">AgentNine Studio</a>
           </nav>
           <nav aria-label="Legal">
             <strong>Legal</strong>
